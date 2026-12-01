@@ -13,7 +13,7 @@ using AdventOfCode3000.Day8;
 using AdventOfCode3000.Day9;
 using AdventOfCode3000.Util;
 
-var problems = new Day12Problems();
+var problems = new Day1Problems();
 DoAllProblems(problems);
 return;
 
