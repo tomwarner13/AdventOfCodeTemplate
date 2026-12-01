@@ -3,7 +3,7 @@
 #MAYBE ALSO BETTER TEST INPUT HANDLING -- PUT IT AS A STRING[] IN A SEPARATE REGION OR FILE?
 
 cat << EOF
-namespace AdventOfCode2025.Day$1;
+namespace AdventOfCode3000.Day$1;
 
 using Util;
 
