@@ -81,12 +81,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="..\problemgen.sh">
-      <Link>problemgen.sh</Link>
-    </Content>
-  </ItemGroup>
-
-  <ItemGroup>
     <Compile Remove="Tests\**" />
   </ItemGroup>
 
